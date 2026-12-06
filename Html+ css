@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title> inline CSS<title</title>
+<title> inline CSS</title>
 </head>
 <body>
 <h1 style = "color : red;">hello world</h1>
