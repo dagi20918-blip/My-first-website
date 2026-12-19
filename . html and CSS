@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body{background-color:red;}
+h1{font-family: verdana; color: yellow;text-align: centered;}
+p{font-size:25px;color: green;}
+</style>
+</head>
+<body>
+<h1> Dagi website</h1>
+<p> welcome to Dagi website</p>
+</body>
+</html>
